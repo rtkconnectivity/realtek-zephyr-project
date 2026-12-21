@@ -8,8 +8,8 @@ manifest:
       url-base: https://github.com/rtkconnectivity
     - name: zephyr
       url-base: https://github.com/zephyrproject-rtos
-    - name: pankore
-      url-base: https://github.com/pankore
+    - name: project-chip
+      url-base: https://github.com/project-chip
 
   defaults:
     remote: rtkconnectivity
@@ -65,8 +65,8 @@ manifest:
         - crypto
 
     - name: connectedhomeip
-      remote: pankore
-      revision: rtl8777g_zephyr_dev
+      remote: project-chip
+      revision: master
       path: modules/lib/connectedhomeip
       groups:
         - matter
